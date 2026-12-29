@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+deepface
+pandas
+numpy
+tensorflow==2.20.0
+tf-keras==2.20.1
